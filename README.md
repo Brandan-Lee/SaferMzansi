@@ -32,8 +32,6 @@ Resilient local SQLite storage, client-side AES-256 encryption, queued backgroun
 
 ## UI Walkthrough
 
-> GitHub strips runtime scripts, so native JS carousels are not supported in Markdown. Below, screens are grouped by user journey with click-to-zoom full-resolution previews.
-
 <details open>
 <summary><strong>1. Onboarding &amp; Authentication</strong> · 4 screens</summary>
 <br>
