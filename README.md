@@ -19,7 +19,7 @@ Local SQLite access for account data and emergency info, with automatic sync, en
 
 ## Screenshots
 
-> GitHub strips scripts, so true JS carousels aren't supported natively in Markdown. Each flow below uses a compact **horizontal strip** inside a collapsible `<details>` drawer—click any screenshot to open full resolution.
+> GitHub strips scripts, so true JS carousels aren't supported natively in Markdown. Each flow below uses a compact **horizontal strip** inside a collapsible `<details>` drawer—click any screenshot to open full resolution. If **Delete Profile** still fails to render, verify `6a0ea492-67b1-4223-8b80-b1eda745ec48` in an incognito tab or re-upload it to `docs/screenshots/delete-profile.png`.
 
 <details open>
 <summary><strong>Onboarding &amp; Authentication</strong> · 4 screens</summary>
@@ -55,9 +55,13 @@ Local SQLite access for account data and emergency info, with automatic sync, en
 <summary><strong>Support, Profile, Timer &amp; Decoy</strong> · 8 screens</summary>
 <br>
 
-| Support | Settings | Profile | Edit Profile | Delete Profile | Timer | Decoy | Update Decoy |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| <a href="https://github.com/user-attachments/assets/9862d356-508a-4582-8e5b-a18c2d0876c4"><img src="https://github.com/user-attachments/assets/9862d356-508a-4582-8e5b-a18c2d0876c4" alt="View Support Services" height="240" /></a> | <a href="https://github.com/user-attachments/assets/5ef23b4b-ce68-49c9-b701-4dc9ea9ac6b9"><img src="https://github.com/user-attachments/assets/5ef23b4b-ce68-49c9-b701-4dc9ea9ac6b9" alt="Settings Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/e6e3e633-4aa4-4346-88c7-4f0bb100c253"><img src="https://github.com/user-attachments/assets/e6e3e633-4aa4-4346-88c7-4f0bb100c253" alt="View User Profile Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/c86927d6-6837-4c27-8363-515efca62e14"><img src="https://github.com/user-attachments/assets/c86927d6-6837-4c27-8363-515efca62e14" alt="Edit User Profile Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/6a0ea492-67b1-4223-8b80-b1eda745ec48"><img src="https://github.com/user-attachments/assets/6a0ea492-67b1-4223-8b80-b1eda745ec48" alt="Delete User Profile Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/e59a117f-65cd-421d-9e60-8ec01b4caa06"><img src="https://github.com/user-attachments/assets/e59a117f-65cd-421d-9e60-8ec01b4caa06" alt="Emergency Timer Configuration Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/0229009d-4436-4659-b4f0-175f5ac7a8dc"><img src="https://github.com/user-attachments/assets/0229009d-4436-4659-b4f0-175f5ac7a8dc" alt="Decoy Configuration Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/8ac78b1e-37ad-4ae7-865c-f6d5ecfa7c0f"><img src="https://github.com/user-attachments/assets/8ac78b1e-37ad-4ae7-865c-f6d5ecfa7c0f" alt="Update Decoy Configuration Screen" height="240" /></a> |
+| Support | Settings | Profile | Edit Profile |
+| :---: | :---: | :---: | :---: |
+| <a href="https://github.com/user-attachments/assets/9862d356-508a-4582-8e5b-a18c2d0876c4"><img src="https://github.com/user-attachments/assets/9862d356-508a-4582-8e5b-a18c2d0876c4" alt="View Support Services" height="240" /></a> | <a href="https://github.com/user-attachments/assets/5ef23b4b-ce68-49c9-b701-4dc9ea9ac6b9"><img src="https://github.com/user-attachments/assets/5ef23b4b-ce68-49c9-b701-4dc9ea9ac6b9" alt="Settings Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/e6e3e633-4aa4-4346-88c7-4f0bb100c253"><img src="https://github.com/user-attachments/assets/e6e3e633-4aa4-4346-88c7-4f0bb100c253" alt="View User Profile Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/c86927d6-6837-4c27-8363-515efca62e14"><img src="https://github.com/user-attachments/assets/c86927d6-6837-4c27-8363-515efca62e14" alt="Edit User Profile Screen" height="240" /></a> |
+
+| Delete Profile | Timer | Decoy | Update Decoy |
+| :---: | :---: | :---: | :---: |
+| <a href="https://github.com/user-attachments/assets/6a0ea492-67b1-4223-8b80-b1eda745ec48?v=2"><img src="https://github.com/user-attachments/assets/6a0ea492-67b1-4223-8b80-b1eda745ec48?v=2" alt="Delete User Profile Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/e59a117f-65cd-421d-9e60-8ec01b4caa06"><img src="https://github.com/user-attachments/assets/e59a117f-65cd-421d-9e60-8ec01b4caa06" alt="Emergency Timer Configuration Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/0229009d-4436-4659-b4f0-175f5ac7a8dc"><img src="https://github.com/user-attachments/assets/0229009d-4436-4659-b4f0-175f5ac7a8dc" alt="Decoy Configuration Screen" height="240" /></a> | <a href="https://github.com/user-attachments/assets/8ac78b1e-37ad-4ae7-865c-f6d5ecfa7c0f"><img src="https://github.com/user-attachments/assets/8ac78b1e-37ad-4ae7-865c-f6d5ecfa7c0f" alt="Update Decoy Configuration Screen" height="240" /></a> |
 
 </details>
 
